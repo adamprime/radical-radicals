@@ -17,5 +17,5 @@ Radical Radicals is a single-page web app for reviewing simplified Chinese radic
 
 ## Links
 
-- App: https://adamprime.github.io/radical-radicals/
+- App: https://radicals.adamtervort.com/
 - Source: https://github.com/adamprime/radical-radicals
