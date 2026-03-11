@@ -1,0 +1,21 @@
+# Radical Radicals
+
+> A stupidly fun way to memorize 175 simplified Chinese radicals. Flashcards, multiple choice, and spaced repetition -- guided by two surfer dude mascots (部 and 首) who traded their surfboards for study guides.
+
+## What This Is
+
+Radical Radicals is a single-page web app for reviewing simplified Chinese radicals. It supports four quiz modes: flashcard (character-to-pinyin and pinyin-to-character) and multiple choice (both directions). It uses Leitner-box spaced repetition so the stuff you're getting wrong shows up more often.
+
+## Key Features
+
+- 175 simplified Chinese radicals with pinyin, English names, and descriptions
+- Alternate radical forms tested as separate cards
+- Configurable range (default: radicals 1-84)
+- Session-based spaced repetition (3-box Leitner system)
+- Light and dark mode with OS auto-detection
+- Mobile-first design, works on any device with a browser
+
+## Links
+
+- App: https://adamprime.github.io/radical-radicals/
+- Source: https://github.com/adamprime/radical-radicals
