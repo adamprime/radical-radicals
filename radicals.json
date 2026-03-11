@@ -218,7 +218,8 @@
     "chineseName": "阝部",
     "englishName": "left-side ear radical",
     "description": "Expresses mountains and place names",
-    "strokeCount": 2
+    "strokeCount": 2,
+    "positionHint": "left"
   },
   {
     "number": 22,
@@ -228,7 +229,8 @@
     "chineseName": "阝部",
     "englishName": "right-side ear radical",
     "description": "Expresses cities, nations, places, habitation,surnames",
-    "strokeCount": 2
+    "strokeCount": 2,
+    "positionHint": "right"
   },
   {
     "number": 23,
