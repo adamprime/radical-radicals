@@ -112,6 +112,11 @@
 
   /* Dark card back gradient */
   .dark .card-back-gradient { background: linear-gradient(135deg, #312e81 0%, #164e63 100%) !important; }
+
+  /* Help modal */
+  .help-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 1rem; animation: fadeIn 0.2s ease-out; }
+  .help-modal { max-width: 28rem; width: 100%; max-height: 85vh; overflow-y: auto; border-radius: 1.5rem; padding: 1.5rem; animation: bounceIn 0.3s ease-out; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 </style>
 </head>
 <body class="min-h-screen" style="background: linear-gradient(135deg, #eef2ff 0%, #ffffff 50%, #ecfeff 100%)">
@@ -149,6 +154,9 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 });
 
 applyDarkMode();
+
+// --- Help Modal ---
+let showHelp = false;
 
 // --- App State ---
 let state = {
@@ -353,11 +361,73 @@ function renderProgress() {
 }
 
 function renderThemeToggle() {
-  return h('button', {
-    className: 'fixed top-4 right-4 w-10 h-10 rounded-full bg-white shadow-lg flex items-center justify-center text-lg btn-mode z-50',
-    onClick: toggleDarkMode,
-    title: darkMode ? 'Switch to light mode' : 'Switch to dark mode',
-  }, darkMode ? '\u2600\uFE0F' : '\u{1F319}');
+  return h('div', { className: 'fixed top-4 right-4 flex gap-2 z-50' },
+    h('button', {
+      className: 'w-10 h-10 rounded-full bg-white shadow-lg flex items-center justify-center text-lg btn-mode font-bold text-indigo-500',
+      onClick: () => { showHelp = true; render(); },
+      title: 'How it works',
+    }, '?'),
+    h('button', {
+      className: 'w-10 h-10 rounded-full bg-white shadow-lg flex items-center justify-center text-lg btn-mode',
+      onClick: toggleDarkMode,
+      title: darkMode ? 'Switch to light mode' : 'Switch to dark mode',
+    }, darkMode ? '\u2600\uFE0F' : '\u{1F319}'),
+  );
+}
+
+function renderHelpModal() {
+  if (!showHelp) return null;
+
+  const section = (title, text) => h('div', { className: 'mb-4' },
+    h('h3', { className: 'font-bold text-indigo-500 text-sm uppercase tracking-wider mb-1' }, title),
+    ...(Array.isArray(text) ? text : [h('p', { className: 'text-gray-600 text-sm leading-relaxed' }, text)]),
+  );
+
+  return h('div', {
+    className: 'help-overlay',
+    onClick: (e) => { if (e.target === e.currentTarget) { showHelp = false; render(); } },
+  },
+    h('div', { className: 'help-modal bg-white shadow-xl' },
+      h('div', { className: 'flex items-center justify-between mb-4' },
+        h('div', { className: 'flex items-center gap-2' },
+          h('span', { className: 'radical-char text-2xl' }, '部'),
+          h('span', { className: 'font-black text-indigo-600 text-lg' }, 'How It Works'),
+          h('span', { className: 'radical-char text-2xl' }, '首'),
+        ),
+        h('button', {
+          className: 'w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-gray-400 hover:text-gray-600 btn-mode',
+          onClick: () => { showHelp = false; render(); },
+        }, '\u2715'),
+      ),
+
+      section('Spaced Repetition', 'Radical Radicals uses a 3-box system to make sure you spend more time on the cards you\'re still learning. Every card starts in Box 1 and shows up frequently. Get it right and it moves to Box 2 (less frequent), then Box 3 (rare). Get it wrong and it drops back to Box 1. Your session is complete when every card has reached Box 3 \u2014 meaning you\'ve gotten each one right at least a few times.'),
+
+      section('Flashcards', [
+        h('p', { className: 'text-gray-600 text-sm leading-relaxed mb-2' }, h('strong', null, 'Character \u2192 Pinyin: '), 'See the radical character, tap to reveal its pronunciation (pinyin) and English name.'),
+        h('p', { className: 'text-gray-600 text-sm leading-relaxed' }, h('strong', null, 'Pinyin \u2192 Character: '), 'See the pinyin and English name, tap to reveal the radical character. You grade yourself \u2014 tap "Got it" or "Wrong."'),
+      ]),
+
+      section('Multiple Choice', [
+        h('p', { className: 'text-gray-600 text-sm leading-relaxed mb-2' }, h('strong', null, 'Character \u2192 Pinyin: '), 'See a radical character and pick the correct pinyin from three choices.'),
+        h('p', { className: 'text-gray-600 text-sm leading-relaxed' }, h('strong', null, 'Pinyin \u2192 Character: '), 'See the pinyin and pick the correct radical from three characters. Distractors are chosen from radicals with the same stroke count to keep you honest.'),
+      ]),
+
+      section('Alternate Forms', 'Many radicals have alternate written forms (e.g., \u6C34 can also appear as \u6C35 or \u6C3A). When "Include alternate forms" is on, these are tested as separate cards so you learn to recognize every version.'),
+
+      section('Tips', [
+        h('p', { className: 'text-gray-600 text-sm leading-relaxed mb-2' }, '\u{1F3C4} Mix all four modes for the best review \u2014 variety keeps your brain on its toes.'),
+        h('p', { className: 'text-gray-600 text-sm leading-relaxed mb-2' }, '\u{1F30A} The progress bar shows green (mastered), yellow (learning), and gray (new) cards.'),
+        h('p', { className: 'text-gray-600 text-sm leading-relaxed' }, '\u{1F64F} Don\'t sweat wrong answers \u2014 that\'s literally how spaced repetition works. The ones you miss just come back more often.'),
+      ]),
+
+      h('div', { className: 'text-center mt-4 pt-3 border-t border-gray-100' },
+        h('button', {
+          className: 'px-6 py-2 bg-indigo-500 text-white font-bold rounded-xl btn-mode',
+          onClick: () => { showHelp = false; render(); },
+        }, '\u{1F918} Got it, let\'s go'),
+      ),
+    ),
+  );
 }
 
 function renderHome() {
@@ -664,6 +734,8 @@ function render() {
   }
 
   app.appendChild(content);
+  const helpEl = renderHelpModal();
+  if (helpEl) app.appendChild(helpEl);
 }
 
 render();
