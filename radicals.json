@@ -1,0 +1,1841 @@
+[
+  {
+    "number": 1,
+    "character": "一",
+    "alternates": [],
+    "pinyin": "héng",
+    "chineseName": "横部",
+    "englishName": "horizontal radical",
+    "description": "As a radical expresses number related characters",
+    "strokeCount": 1
+  },
+  {
+    "number": 2,
+    "character": "丨",
+    "alternates": [],
+    "pinyin": "shù",
+    "chineseName": "竖部",
+    "englishName": "vertical radical",
+    "description": "Used to mean connected throughout from top to bottom. As a      radical is only expressed as a stroke",
+    "strokeCount": 1
+  },
+  {
+    "number": 3,
+    "character": "丿",
+    "alternates": [],
+    "pinyin": "pǐe",
+    "chineseName": "撇部",
+    "englishName": "left-falling radical",
+    "description": "As a radical is only expressed as a stroke",
+    "strokeCount": 1
+  },
+  {
+    "number": 4,
+    "character": "丶",
+    "alternates": [],
+    "pinyin": "diǎn",
+    "chineseName": "点部",
+    "englishName": "dot radical",
+    "description": "Formerly meant wick or candlelight. As a radical is only expressed    as a stroke",
+    "strokeCount": 1
+  },
+  {
+    "number": 5,
+    "character": "乙",
+    "alternates": [
+      "乛",
+      "乚"
+    ],
+    "pinyin": "yǐ",
+    "chineseName": "乙部",
+    "englishName": "2nd Heavenly Stem radical",
+    "description": "As a radical is only expressed as a stroke",
+    "strokeCount": 1
+  },
+  {
+    "number": 6,
+    "character": "二",
+    "alternates": [],
+    "pinyin": "èr",
+    "chineseName": "二部",
+    "englishName": "#2 radical",
+    "description": "As a radical its only expressed as a stroke",
+    "strokeCount": 2
+  },
+  {
+    "number": 7,
+    "character": "十",
+    "alternates": [],
+    "pinyin": "shí",
+    "chineseName": "十部",
+    "englishName": "#10 radical",
+    "description": "Expresses number characters with the number ten",
+    "strokeCount": 2
+  },
+  {
+    "number": 8,
+    "character": "厂",
+    "alternates": [],
+    "pinyin": "chǎng",
+    "chineseName": "厂部",
+    "englishName": "factory radical",
+    "description": "Expresses things related to cliffs, mountains, stones, houses",
+    "strokeCount": 2
+  },
+  {
+    "number": 9,
+    "character": "匚",
+    "alternates": [],
+    "pinyin": "fāng",
+    "chineseName": "匚部",
+    "englishName": "square radical",
+    "description": "Expresses square shaped objects or other containers",
+    "strokeCount": 2
+  },
+  {
+    "number": 10,
+    "character": "卜",
+    "alternates": [],
+    "pinyin": "bǔ",
+    "chineseName": "卜部",
+    "englishName": "divination radical",
+    "description": "Expresses things related to divination and trigrams",
+    "strokeCount": 2
+  },
+  {
+    "number": 11,
+    "character": "冂",
+    "alternates": [],
+    "pinyin": "jǐong",
+    "chineseName": "冂部",
+    "englishName": "door radical",
+    "description": "Expresses matters related to areas or regions",
+    "strokeCount": 2
+  },
+  {
+    "number": 12,
+    "character": "八",
+    "alternates": [
+      "丷",
+      "ハ"
+    ],
+    "pinyin": "bā",
+    "chineseName": "八部",
+    "englishName": "#8 radical",
+    "description": "八部 #8 radical. Expresses matters involving separation, divisions, dispersion, opposites or contrariness",
+    "strokeCount": 2
+  },
+  {
+    "number": 13,
+    "character": "人",
+    "alternates": [
+      "亻",
+      "入"
+    ],
+    "pinyin": "rén",
+    "chineseName": "人部",
+    "englishName": "human radical",
+    "description": "Express actions, behavior, personality, addresses related to humans",
+    "strokeCount": 2
+  },
+  {
+    "number": 14,
+    "character": "勹",
+    "alternates": [],
+    "pinyin": "bāo",
+    "chineseName": "勹部",
+    "englishName": "package radical",
+    "description": "Expresses matters related to humans",
+    "strokeCount": 2
+  },
+  {
+    "number": 15,
+    "character": "几",
+    "alternates": [],
+    "pinyin": "jī",
+    "chineseName": "几部",
+    "englishName": "teapoy radical",
+    "description": "Expresses small wooden tables and utensils",
+    "strokeCount": 2
+  },
+  {
+    "number": 16,
+    "character": "儿",
+    "alternates": [],
+    "pinyin": "ér",
+    "chineseName": "儿部",
+    "englishName": "son radical",
+    "description": "Expresses matters related to people",
+    "strokeCount": 2
+  },
+  {
+    "number": 17,
+    "character": "亠",
+    "alternates": [],
+    "pinyin": "tóu",
+    "chineseName": "亠部",
+    "englishName": "lid radical",
+    "description": "Only expressed as a stroke",
+    "strokeCount": 2
+  },
+  {
+    "number": 18,
+    "character": "冫",
+    "alternates": [],
+    "pinyin": "bīng",
+    "chineseName": "冫部",
+    "englishName": "ice radical",
+    "description": "Expresses things related to low temperature and water",
+    "strokeCount": 2
+  },
+  {
+    "number": 19,
+    "character": "冖",
+    "alternates": [],
+    "pinyin": "mì",
+    "chineseName": "冖部",
+    "englishName": "cover radical",
+    "description": "Expresses matters related to covering or coverage",
+    "strokeCount": 2
+  },
+  {
+    "number": 20,
+    "character": "卩",
+    "alternates": [
+      "⺋"
+    ],
+    "pinyin": "jué",
+    "chineseName": "卩部",
+    "englishName": "seiza radical",
+    "description": "Expresses bending over or kneeling",
+    "strokeCount": 2
+  },
+  {
+    "number": 21,
+    "character": "阝",
+    "alternates": [],
+    "pinyin": "fù",
+    "chineseName": "阝部",
+    "englishName": "left-side ear radical",
+    "description": "Expresses mountains and place names",
+    "strokeCount": 2
+  },
+  {
+    "number": 22,
+    "character": "阝",
+    "alternates": [],
+    "pinyin": "yì",
+    "chineseName": "阝部",
+    "englishName": "right-side ear radical",
+    "description": "Expresses cities, nations, places, habitation,surnames",
+    "strokeCount": 2
+  },
+  {
+    "number": 23,
+    "character": "凵",
+    "alternates": [],
+    "pinyin": "kǎn",
+    "chineseName": "凵部",
+    "englishName": "pit radical",
+    "description": "Expresses recesses, depressions",
+    "strokeCount": 2
+  },
+  {
+    "number": 24,
+    "character": "刀",
+    "alternates": [
+      "刂",
+      "⺈"
+    ],
+    "pinyin": "dāo",
+    "chineseName": "刀部",
+    "englishName": "knife radical",
+    "description": "Expresses things related to knives and actions",
+    "strokeCount": 2
+  },
+  {
+    "number": 25,
+    "character": "力",
+    "alternates": [],
+    "pinyin": "lì",
+    "chineseName": "力部",
+    "englishName": "force radical",
+    "description": "Expresses strength, power, military might",
+    "strokeCount": 2
+  },
+  {
+    "number": 26,
+    "character": "厶",
+    "alternates": [],
+    "pinyin": "sī",
+    "chineseName": "厶部",
+    "englishName": "kneeling radical",
+    "description": "Expresses matters that are personal or private",
+    "strokeCount": 2
+  },
+  {
+    "number": 27,
+    "character": "又",
+    "alternates": [
+      "ヌ"
+    ],
+    "pinyin": "yòu",
+    "chineseName": "又部",
+    "englishName": "right hand radical",
+    "description": "Expresses things related to the hand and actions",
+    "strokeCount": 2
+  },
+  {
+    "number": 28,
+    "character": "廴",
+    "alternates": [],
+    "pinyin": "yǐn",
+    "chineseName": "廴部",
+    "englishName": "travel radical",
+    "description": "Expresses things related to travel",
+    "strokeCount": 2
+  },
+  {
+    "number": 29,
+    "character": "工",
+    "alternates": [],
+    "pinyin": "gōng",
+    "chineseName": "工部",
+    "englishName": "craftsman radical",
+    "description": "Expresses things related to tools, craftsmanship, work, exploits",
+    "strokeCount": 3
+  },
+  {
+    "number": 30,
+    "character": "土",
+    "alternates": [],
+    "pinyin": "tǔ",
+    "chineseName": "土部",
+    "englishName": "soil radical",
+    "description": "Expresses things related to soil, ground, and earth",
+    "strokeCount": 3
+  },
+  {
+    "number": 31,
+    "character": "士",
+    "alternates": [],
+    "pinyin": "shì",
+    "chineseName": "士部",
+    "englishName": "literati radical",
+    "description": "Expresses things related to men",
+    "strokeCount": 3
+  },
+  {
+    "number": 32,
+    "character": "艹",
+    "alternates": [],
+    "pinyin": "cǎo",
+    "chineseName": "艹部",
+    "englishName": "grass radical",
+    "description": "Expresses things related to plants, herbs, vegetation",
+    "strokeCount": 3
+  },
+  {
+    "number": 33,
+    "character": "寸",
+    "alternates": [],
+    "pinyin": "cùn",
+    "chineseName": "寸部",
+    "englishName": "measurement radical",
+    "description": "Expresses things related to length, measurements, codes",
+    "strokeCount": 3
+  },
+  {
+    "number": 34,
+    "character": "廾",
+    "alternates": [],
+    "pinyin": "gǒng",
+    "chineseName": "廾部",
+    "englishName": "cupped hands radical",
+    "description": "Expresses actions using both hands to hold or do something",
+    "strokeCount": 3
+  },
+  {
+    "number": 35,
+    "character": "大",
+    "alternates": [],
+    "pinyin": "dà",
+    "chineseName": "大部",
+    "englishName": "big radical",
+    "description": "Expresses people or large things",
+    "strokeCount": 3
+  },
+  {
+    "number": 36,
+    "character": "尢",
+    "alternates": [],
+    "pinyin": "wǎng",
+    "chineseName": "尢部",
+    "englishName": "cripple radical",
+    "description": "Expresses crippled or fragmentary things",
+    "strokeCount": 3
+  },
+  {
+    "number": 37,
+    "character": "弋",
+    "alternates": [],
+    "pinyin": "yì",
+    "chineseName": "弋部",
+    "englishName": "grappling arrow radical",
+    "description": "Expresses weapons or function radical to compose characters",
+    "strokeCount": 3
+  },
+  {
+    "number": 38,
+    "character": "小",
+    "alternates": [
+      "⺌"
+    ],
+    "pinyin": "xiǎo",
+    "chineseName": "小部",
+    "englishName": "small radical",
+    "description": "Expresses minuscule or small things",
+    "strokeCount": 3
+  },
+  {
+    "number": 39,
+    "character": "口",
+    "alternates": [],
+    "pinyin": "kǒu",
+    "chineseName": "口部",
+    "englishName": "mouth radical",
+    "description": "Expresses things related to the mouth, language, sounds",
+    "strokeCount": 3
+  },
+  {
+    "number": 40,
+    "character": "囗",
+    "alternates": [],
+    "pinyin": "wéi",
+    "chineseName": "囗部",
+    "englishName": "surrounding radical",
+    "description": "Expresses things enclosed encompassed , encircled",
+    "strokeCount": 3
+  },
+  {
+    "number": 41,
+    "character": "巾",
+    "alternates": [],
+    "pinyin": "jīn",
+    "chineseName": "巾部",
+    "englishName": "cloth radical",
+    "description": "Expresses things related to fabrics and textiles",
+    "strokeCount": 3
+  },
+  {
+    "number": 42,
+    "character": "山",
+    "alternates": [],
+    "pinyin": "shān",
+    "chineseName": "山部",
+    "englishName": "mountain radical",
+    "description": "Expresses mountains, stones, immense things",
+    "strokeCount": 3
+  },
+  {
+    "number": 43,
+    "character": "彳",
+    "alternates": [],
+    "pinyin": "chì",
+    "chineseName": "彳部",
+    "englishName": "traveling radical",
+    "description": "Expresses walking, roads , distances, actions of the feet, and  human behavior",
+    "strokeCount": 3
+  },
+  {
+    "number": 44,
+    "character": "彡",
+    "alternates": [],
+    "pinyin": "shān",
+    "chineseName": "彡部",
+    "englishName": "feather radical",
+    "description": "Express pictures, images, decorations, whiskers",
+    "strokeCount": 3
+  },
+  {
+    "number": 45,
+    "character": "夕",
+    "alternates": [],
+    "pinyin": "xī",
+    "chineseName": "夕部",
+    "englishName": "night radical",
+    "description": "Expresses things related to time, night, and nighttime activities",
+    "strokeCount": 3
+  },
+  {
+    "number": 46,
+    "character": "夊",
+    "alternates": [],
+    "pinyin": "suì",
+    "chineseName": "sl夊部",
+    "englishName": "stroll radical",
+    "description": "Expresses things related to foot actions",
+    "strokeCount": 3
+  },
+  {
+    "number": 47,
+    "character": "广",
+    "alternates": [],
+    "pinyin": "guǎng",
+    "chineseName": "广部",
+    "englishName": "edifice radical",
+    "description": "Expresses things related to houses and buildings",
+    "strokeCount": 3
+  },
+  {
+    "number": 48,
+    "character": "门",
+    "alternates": [],
+    "pinyin": "mén",
+    "chineseName": "门部",
+    "englishName": "door radical",
+    "description": "Expresses things related to doors, gates, openings, buildings, and fighting",
+    "strokeCount": 3
+  },
+  {
+    "number": 49,
+    "character": "宀",
+    "alternates": [],
+    "pinyin": "mián",
+    "chineseName": "宀部",
+    "englishName": "roof radical",
+    "description": "Expresses things related to houses, roofs, rooms, buildings",
+    "strokeCount": 3
+  },
+  {
+    "number": 50,
+    "character": "辶",
+    "alternates": [],
+    "pinyin": "chuò",
+    "chineseName": "辶部",
+    "englishName": "going radical",
+    "description": "Expresses stop and start, progress and recede, and actions related to travel",
+    "strokeCount": 3
+  },
+  {
+    "number": 51,
+    "character": "彐",
+    "alternates": [],
+    "pinyin": "jì",
+    "chineseName": "彐部",
+    "englishName": "hoghead radical",
+    "description": "Only acts a character filler",
+    "strokeCount": 3
+  },
+  {
+    "number": 52,
+    "character": "尸",
+    "alternates": [],
+    "pinyin": "shī",
+    "chineseName": "尸部",
+    "englishName": "corpse radical",
+    "description": "Expresses things related to the human body, dead bodies, behavioral actions, and rooms",
+    "strokeCount": 3
+  },
+  {
+    "number": 53,
+    "character": "己",
+    "alternates": [],
+    "pinyin": "jǐ",
+    "chineseName": "己部",
+    "englishName": "thread radical",
+    "description": "巳部fetus radical. Expresses things related to babies and people",
+    "strokeCount": 3
+  },
+  {
+    "number": 54,
+    "character": "弓",
+    "alternates": [],
+    "pinyin": "gōng",
+    "chineseName": "弓部",
+    "englishName": "bow radical",
+    "description": "Expresses things related to bows and pulling actions",
+    "strokeCount": 3
+  },
+  {
+    "number": 55,
+    "character": "子",
+    "alternates": [],
+    "pinyin": "zǐ",
+    "chineseName": "子部",
+    "englishName": "child radical",
+    "description": "Expresses things related to children",
+    "strokeCount": 3
+  },
+  {
+    "number": 56,
+    "character": "屮",
+    "alternates": [],
+    "pinyin": "chè",
+    "chineseName": "屮部",
+    "englishName": "grass radical",
+    "description": "Expresses things related to grass, herbs, and plants",
+    "strokeCount": 3
+  },
+  {
+    "number": 57,
+    "character": "女",
+    "alternates": [],
+    "pinyin": "nǚ",
+    "chineseName": "女部",
+    "englishName": "female radical",
+    "description": "Expresses things related to women, surnames, and beauty. Also expresses poor dispositions",
+    "strokeCount": 3
+  },
+  {
+    "number": 58,
+    "character": "马",
+    "alternates": [],
+    "pinyin": "mǎ",
+    "chineseName": "马部",
+    "englishName": "horse radical",
+    "description": "Expresses things related to horses",
+    "strokeCount": 3
+  },
+  {
+    "number": 59,
+    "character": "幺",
+    "alternates": [],
+    "pinyin": "yāo",
+    "chineseName": "幺部",
+    "englishName": "little radical",
+    "description": "Expresses things related to small things and threads",
+    "strokeCount": 3
+  },
+  {
+    "number": 60,
+    "character": "巛",
+    "alternates": [],
+    "pinyin": "chuān",
+    "chineseName": "巛部",
+    "englishName": "current radical",
+    "description": "Expresses things related to water flow",
+    "strokeCount": 3
+  },
+  {
+    "number": 61,
+    "character": "王",
+    "alternates": [
+      "玉"
+    ],
+    "pinyin": "wáng",
+    "chineseName": "王部",
+    "englishName": "king radical",
+    "description": "Expresses things related to jade stone, jade ware, and processed jade",
+    "strokeCount": 4
+  },
+  {
+    "number": 62,
+    "character": "韦",
+    "alternates": [],
+    "pinyin": "wéi",
+    "chineseName": "韦部",
+    "englishName": "tanned leather radical",
+    "description": "Expresses things related to being surrounded",
+    "strokeCount": 4
+  },
+  {
+    "number": 63,
+    "character": "木",
+    "alternates": [],
+    "pinyin": "mù",
+    "chineseName": "木部",
+    "englishName": "wood radical",
+    "description": "Express things related to plants, trees, and wooden products",
+    "strokeCount": 4
+  },
+  {
+    "number": 64,
+    "character": "犬",
+    "alternates": [
+      "犭"
+    ],
+    "pinyin": "quǎn",
+    "chineseName": "犬部",
+    "englishName": "canine radical",
+    "description": "反犬旁opposite canine side. Expresses things related to dogs and animals",
+    "strokeCount": 4
+  },
+  {
+    "number": 65,
+    "character": "歹",
+    "alternates": [],
+    "pinyin": "dǎi",
+    "chineseName": "歹部",
+    "englishName": "malevolence radical",
+    "description": "Expresses things related to death, funerals, and damage",
+    "strokeCount": 4
+  },
+  {
+    "number": 66,
+    "character": "车",
+    "alternates": [],
+    "pinyin": "chē",
+    "chineseName": "车部",
+    "englishName": "cart radical",
+    "description": "Expresses things related to carts, wagons, and vehicles",
+    "strokeCount": 4
+  },
+  {
+    "number": 67,
+    "character": "戈",
+    "alternates": [],
+    "pinyin": "gē",
+    "chineseName": "戈部",
+    "englishName": "dagger-axe radical",
+    "description": "Expresses things related to weaponry, war, and massacre",
+    "strokeCount": 4
+  },
+  {
+    "number": 68,
+    "character": "比",
+    "alternates": [],
+    "pinyin": "bǐ",
+    "chineseName": "比部",
+    "englishName": "comparative radical",
+    "description": "Expresses things related to being juxtaposed, near, or side-by-side",
+    "strokeCount": 4
+  },
+  {
+    "number": 69,
+    "character": "瓦",
+    "alternates": [],
+    "pinyin": "wǎ",
+    "chineseName": "瓦部",
+    "englishName": "earthenware radical",
+    "description": "Expresses things related to pottery, clay vessels, and homemade products",
+    "strokeCount": 4
+  },
+  {
+    "number": 70,
+    "character": "止",
+    "alternates": [],
+    "pinyin": "zhǐ",
+    "chineseName": "止部",
+    "englishName": "stop radical",
+    "description": "Expresses thing related to the feet or actions of the feet",
+    "strokeCount": 4
+  },
+  {
+    "number": 71,
+    "character": "攴",
+    "alternates": [
+      "攵",
+      "殳"
+    ],
+    "pinyin": "pū",
+    "chineseName": "攴部",
+    "englishName": "cane radical",
+    "description": "Expresses actions to knock, tap, hit, or strike or things related to doing or working on something",
+    "strokeCount": 4
+  },
+  {
+    "number": 72,
+    "character": "日",
+    "alternates": [],
+    "pinyin": "rì",
+    "chineseName": "日部",
+    "englishName": "sun radical",
+    "description": "Expresses things related to the sun, light, time, and dryness",
+    "strokeCount": 4
+  },
+  {
+    "number": 73,
+    "character": "曰",
+    "alternates": [],
+    "pinyin": "yuē",
+    "chineseName": "曰部",
+    "englishName": "speech radical",
+    "description": "Expresses things related to speech and diction",
+    "strokeCount": 4
+  },
+  {
+    "number": 74,
+    "character": "水",
+    "alternates": [
+      "氵",
+      "氺"
+    ],
+    "pinyin": "shuǐ",
+    "chineseName": "水部",
+    "englishName": "water radical",
+    "description": "Expresses things related to rivers, water, liquids",
+    "strokeCount": 4
+  },
+  {
+    "number": 75,
+    "character": "贝",
+    "alternates": [
+      "貝"
+    ],
+    "pinyin": "bèi",
+    "chineseName": "贝部",
+    "englishName": "cowrie radical",
+    "description": "Expresses things related to wealth, currency, trade, or jewelry",
+    "strokeCount": 4
+  },
+  {
+    "number": 76,
+    "character": "见",
+    "alternates": [
+      "見"
+    ],
+    "pinyin": "jiàn",
+    "chineseName": "见部",
+    "englishName": "sight radical",
+    "description": "Expresses things related to looking, vision, actions of the eye",
+    "strokeCount": 4
+  },
+  {
+    "number": 77,
+    "character": "牛",
+    "alternates": [
+      "⺧",
+      "牜"
+    ],
+    "pinyin": "niú",
+    "chineseName": "牛部",
+    "englishName": "bovine radical",
+    "description": "Expresses things related to bovines, cows, cattle",
+    "strokeCount": 4
+  },
+  {
+    "number": 78,
+    "character": "手",
+    "alternates": [
+      "扌"
+    ],
+    "pinyin": "shǒu",
+    "chineseName": "手部",
+    "englishName": "hand radical",
+    "description": "Expresses things related to the hand and actions of the hand",
+    "strokeCount": 4
+  },
+  {
+    "number": 79,
+    "character": "毛",
+    "alternates": [],
+    "pinyin": "máo",
+    "chineseName": "毛部",
+    "englishName": "fur radical",
+    "description": "Expresses things related fur, whiskers, fur skins",
+    "strokeCount": 4
+  },
+  {
+    "number": 80,
+    "character": "气",
+    "alternates": [],
+    "pinyin": "qì",
+    "chineseName": "气部",
+    "englishName": "air radical",
+    "description": "Expresses things related to gas or gaseous chemical elements",
+    "strokeCount": 4
+  },
+  {
+    "number": 81,
+    "character": "片",
+    "alternates": [],
+    "pinyin": "piàn",
+    "chineseName": "片部",
+    "englishName": "slice radical",
+    "description": "Expresses things related to thin slices or slivers",
+    "strokeCount": 4
+  },
+  {
+    "number": 82,
+    "character": "斤",
+    "alternates": [],
+    "pinyin": "jīn",
+    "chineseName": "斤部",
+    "englishName": "catty radical",
+    "description": "Expresses things related to axes, tools, or actions using hand tools",
+    "strokeCount": 4
+  },
+  {
+    "number": 83,
+    "character": "爪",
+    "alternates": [
+      "爫"
+    ],
+    "pinyin": "zhǎo",
+    "chineseName": "爪部",
+    "englishName": "claw radical",
+    "description": "Expresses things related to paws and hand related actions",
+    "strokeCount": 4
+  },
+  {
+    "number": 84,
+    "character": "父",
+    "alternates": [],
+    "pinyin": "fù",
+    "chineseName": "父部",
+    "englishName": "father radical",
+    "description": "Expresses things related to adult males",
+    "strokeCount": 4
+  },
+  {
+    "number": 85,
+    "character": "月",
+    "alternates": [],
+    "pinyin": "yuè",
+    "chineseName": "月部",
+    "englishName": "moon radical",
+    "description": "Expresses things related to moonlight, light, time",
+    "strokeCount": 4
+  },
+  {
+    "number": 86,
+    "character": "欠",
+    "alternates": [],
+    "pinyin": "qiàn",
+    "chineseName": "欠部",
+    "englishName": "yawning radical",
+    "description": "Expresses actions related to the mouth",
+    "strokeCount": 4
+  },
+  {
+    "number": 87,
+    "character": "风",
+    "alternates": [],
+    "pinyin": "fēng",
+    "chineseName": "风部",
+    "englishName": "wind radical",
+    "description": "Expresses things related to wind",
+    "strokeCount": 4
+  },
+  {
+    "number": 88,
+    "character": "殳",
+    "alternates": [],
+    "pinyin": "shū",
+    "chineseName": "殳部",
+    "englishName": "swordspear radical",
+    "description": "殳部swordspear radial. Expresses things that can knock or strike",
+    "strokeCount": 4
+  },
+  {
+    "number": 89,
+    "character": "文",
+    "alternates": [],
+    "pinyin": "wén",
+    "chineseName": "文部",
+    "englishName": "relic radical",
+    "description": "Expresses things related to decorative patterns or adornment",
+    "strokeCount": 4
+  },
+  {
+    "number": 90,
+    "character": "方",
+    "alternates": [],
+    "pinyin": "fāng",
+    "chineseName": "方部",
+    "englishName": "direction radical",
+    "description": "Expresses things related to banners and armies",
+    "strokeCount": 4
+  },
+  {
+    "number": 91,
+    "character": "火",
+    "alternates": [
+      "灬"
+    ],
+    "pinyin": "huǒ",
+    "chineseName": "火部",
+    "englishName": "fire radical",
+    "description": "Expresses things related to fire and light",
+    "strokeCount": 4
+  },
+  {
+    "number": 92,
+    "character": "斗",
+    "alternates": [],
+    "pinyin": "dǒu",
+    "chineseName": "斗部",
+    "englishName": "hopper radical",
+    "description": "Expresses containers similar to hoppers",
+    "strokeCount": 4
+  },
+  {
+    "number": 93,
+    "character": "户",
+    "alternates": [],
+    "pinyin": "hù",
+    "chineseName": "户部",
+    "englishName": "household radical",
+    "description": "Expresses things related to doors and homes",
+    "strokeCount": 4
+  },
+  {
+    "number": 94,
+    "character": "心",
+    "alternates": [
+      "忄",
+      "⺗"
+    ],
+    "pinyin": "xīn",
+    "chineseName": "心部",
+    "englishName": "heart radical",
+    "description": "Expresses things related to feelings, thinking, expressions, psychological activities",
+    "strokeCount": 4
+  },
+  {
+    "number": 95,
+    "character": "爿",
+    "alternates": [
+      "丬"
+    ],
+    "pinyin": "chuáng",
+    "chineseName": "爿部",
+    "englishName": "phonetic radical",
+    "description": "Most often simplified as“丬”, used as a phonetic reminder that sounds like “chuang”",
+    "strokeCount": 4
+  },
+  {
+    "number": 96,
+    "character": "示",
+    "alternates": [
+      "礻"
+    ],
+    "pinyin": "shì",
+    "chineseName": "示部",
+    "englishName": "ritual radical",
+    "description": "Expresses things related to ghosts, gods, sacrifice, ancestral halls and other religious superstitions",
+    "strokeCount": 5
+  },
+  {
+    "number": 97,
+    "character": "石",
+    "alternates": [],
+    "pinyin": "shí",
+    "chineseName": "石部",
+    "englishName": "stone radical",
+    "description": "Expresses things related to rock, soil, stone tools",
+    "strokeCount": 5
+  },
+  {
+    "number": 98,
+    "character": "龙",
+    "alternates": [
+      "龍"
+    ],
+    "pinyin": "lóng",
+    "chineseName": "龙部",
+    "englishName": "dragon radical",
+    "description": "Expresses things related to dragons and deities",
+    "strokeCount": 5
+  },
+  {
+    "number": 99,
+    "character": "业",
+    "alternates": [],
+    "pinyin": "yè",
+    "chineseName": "业部",
+    "englishName": "Has no meaning when used as a radical",
+    "description": "As a character it means industry and karma",
+    "strokeCount": 5
+  },
+  {
+    "number": 100,
+    "character": "目",
+    "alternates": [],
+    "pinyin": "mù",
+    "chineseName": "目部",
+    "englishName": "eye radical",
+    "description": "Expresses things and actions related to the eyes",
+    "strokeCount": 5
+  },
+  {
+    "number": 101,
+    "character": "田",
+    "alternates": [],
+    "pinyin": "tián",
+    "chineseName": "田部",
+    "englishName": "field radical",
+    "description": "Expresses things related to fields are farming",
+    "strokeCount": 5
+  },
+  {
+    "number": 102,
+    "character": "网",
+    "alternates": [
+      "罒"
+    ],
+    "pinyin": "wǎng",
+    "chineseName": "罒部",
+    "englishName": "net radical",
+    "description": "Expresses things and functions related to nets, and by extension the arm of the law and criminals breaking the law",
+    "strokeCount": 5
+  },
+  {
+    "number": 103,
+    "character": "皿",
+    "alternates": [],
+    "pinyin": "mǐn",
+    "chineseName": "皿部",
+    "englishName": "vessel radical",
+    "description": "Expresses things related to vessels and containers",
+    "strokeCount": 5
+  },
+  {
+    "number": 104,
+    "character": "矢",
+    "alternates": [],
+    "pinyin": "shǐ",
+    "chineseName": "矢部",
+    "englishName": "arrow radical",
+    "description": "Expresses things related to arrows, and lengthy or straight objects",
+    "strokeCount": 5
+  },
+  {
+    "number": 105,
+    "character": "禾",
+    "alternates": [],
+    "pinyin": "hé",
+    "chineseName": "禾部",
+    "englishName": "stalk radical",
+    "description": "Expresses things related to grains and agriculture",
+    "strokeCount": 5
+  },
+  {
+    "number": 106,
+    "character": "白",
+    "alternates": [],
+    "pinyin": "bái",
+    "chineseName": "白部",
+    "englishName": "white radical",
+    "description": "Expresses things that are white or luminous",
+    "strokeCount": 5
+  },
+  {
+    "number": 107,
+    "character": "瓜",
+    "alternates": [],
+    "pinyin": "guā",
+    "chineseName": "瓜部",
+    "englishName": "melon radical",
+    "description": "Expresses things related to melons and vines",
+    "strokeCount": 5
+  },
+  {
+    "number": 108,
+    "character": "用",
+    "alternates": [],
+    "pinyin": "yòng",
+    "chineseName": "用部",
+    "englishName": "usage radical",
+    "description": "Expresses things related to clocks and usefulness",
+    "strokeCount": 5
+  },
+  {
+    "number": 109,
+    "character": "鸟",
+    "alternates": [
+      "鳥"
+    ],
+    "pinyin": "niǎo",
+    "chineseName": "鸟部",
+    "englishName": "bird radical",
+    "description": "Expresses things related to flying creatures",
+    "strokeCount": 5
+  },
+  {
+    "number": 110,
+    "character": "疒",
+    "alternates": [],
+    "pinyin": "nè",
+    "chineseName": "疒部",
+    "englishName": "sickness radical",
+    "description": "Expresses things related to disease",
+    "strokeCount": 5
+  },
+  {
+    "number": 111,
+    "character": "立",
+    "alternates": [],
+    "pinyin": "lì",
+    "chineseName": "立部",
+    "englishName": "erect radical",
+    "description": "Expresses things that stand upright",
+    "strokeCount": 5
+  },
+  {
+    "number": 112,
+    "character": "穴",
+    "alternates": [],
+    "pinyin": "xué",
+    "chineseName": "穴部",
+    "englishName": "cavern radical",
+    "description": "Expresses things related to caves, spaces or houses",
+    "strokeCount": 5
+  },
+  {
+    "number": 113,
+    "character": "疋",
+    "alternates": [
+      "⺪"
+    ],
+    "pinyin": "shū",
+    "chineseName": "疋部",
+    "englishName": "foot radical",
+    "description": "Expresses actions and things related to the feet",
+    "strokeCount": 5
+  },
+  {
+    "number": 114,
+    "character": "皮",
+    "alternates": [],
+    "pinyin": "pí",
+    "chineseName": "皮部",
+    "englishName": "skin radical",
+    "description": "Expresses things related to the skin and hide",
+    "strokeCount": 5
+  },
+  {
+    "number": 115,
+    "character": "矛",
+    "alternates": [],
+    "pinyin": "máo",
+    "chineseName": "矛部",
+    "englishName": "spear radical",
+    "description": "Expresses things related to spear-like weapons",
+    "strokeCount": 5
+  },
+  {
+    "number": 116,
+    "character": "母",
+    "alternates": [
+      "毋"
+    ],
+    "pinyin": "mǔ",
+    "chineseName": "母部",
+    "englishName": "mother radical",
+    "description": "Expresses things related to mothers",
+    "strokeCount": 6
+  },
+  {
+    "number": 117,
+    "character": "耒",
+    "alternates": [],
+    "pinyin": "lěi",
+    "chineseName": "耒部",
+    "englishName": "plow radical",
+    "description": "Expresses things related to farming tools and agriculture",
+    "strokeCount": 6
+  },
+  {
+    "number": 118,
+    "character": "老",
+    "alternates": [],
+    "pinyin": "lǎo",
+    "chineseName": "老部",
+    "englishName": "aged radical",
+    "description": "Expresses things related to age",
+    "strokeCount": 6
+  },
+  {
+    "number": 119,
+    "character": "耳",
+    "alternates": [],
+    "pinyin": "ěr",
+    "chineseName": "耳部",
+    "englishName": "ear radical",
+    "description": "Expresses things related to the ear, hearing, and sounds",
+    "strokeCount": 6
+  },
+  {
+    "number": 120,
+    "character": "臣",
+    "alternates": [],
+    "pinyin": "chén",
+    "chineseName": "臣部",
+    "englishName": "minister radical",
+    "description": "Expresses things related to slaves or actions of hanging down the head and bowing over",
+    "strokeCount": 6
+  },
+  {
+    "number": 121,
+    "character": "西",
+    "alternates": [
+      "覀"
+    ],
+    "pinyin": "xī",
+    "chineseName": "西部",
+    "englishName": "nest radical",
+    "description": "(also West).  Expresses things related to covering over or going back and forth",
+    "strokeCount": 6
+  },
+  {
+    "number": 122,
+    "character": "页",
+    "alternates": [
+      "頁"
+    ],
+    "pinyin": "yè",
+    "chineseName": "页部",
+    "englishName": "head radical",
+    "description": "Expresses things related to the head, neck and face. As a character it means “page” as of a book or magazine",
+    "strokeCount": 6
+  },
+  {
+    "number": 123,
+    "character": "虍",
+    "alternates": [],
+    "pinyin": "hū",
+    "chineseName": "虍部",
+    "englishName": "tiger radical",
+    "description": "Expresses things related to tigers",
+    "strokeCount": 6
+  },
+  {
+    "number": 124,
+    "character": "虫",
+    "alternates": [],
+    "pinyin": "chóng",
+    "chineseName": "虫部",
+    "englishName": "bug radical",
+    "description": "Expresses things related to insects and animals",
+    "strokeCount": 6
+  },
+  {
+    "number": 125,
+    "character": "缶",
+    "alternates": [],
+    "pinyin": "fǒu",
+    "chineseName": "缶部",
+    "englishName": "crock radical",
+    "description": "Expresses things related to earthen vessels and containers",
+    "strokeCount": 6
+  },
+  {
+    "number": 126,
+    "character": "舌",
+    "alternates": [],
+    "pinyin": "shé",
+    "chineseName": "舌部",
+    "englishName": "tongue radical",
+    "description": "Expresses things related to the tongue, mouth, and flavor",
+    "strokeCount": 6
+  },
+  {
+    "number": 127,
+    "character": "竹",
+    "alternates": [
+      "⺮"
+    ],
+    "pinyin": "zhú",
+    "chineseName": "竹部",
+    "englishName": "bamboo radical",
+    "description": "Expresses things related to bamboo and bamboo made objects",
+    "strokeCount": 6
+  },
+  {
+    "number": 128,
+    "character": "臼",
+    "alternates": [],
+    "pinyin": "jiù",
+    "chineseName": "臼部",
+    "englishName": "mortar radical",
+    "description": "Expresses things related to mortar",
+    "strokeCount": 6
+  },
+  {
+    "number": 129,
+    "character": "自",
+    "alternates": [],
+    "pinyin": "zì",
+    "chineseName": "自部",
+    "englishName": "nose radical",
+    "description": "Expresses things related to the nose. As a character means “self”",
+    "strokeCount": 6
+  },
+  {
+    "number": 130,
+    "character": "血",
+    "alternates": [],
+    "pinyin": "xuè",
+    "chineseName": "血部",
+    "englishName": "blood radical",
+    "description": "Expresses things related to blood",
+    "strokeCount": 6
+  },
+  {
+    "number": 131,
+    "character": "舟",
+    "alternates": [],
+    "pinyin": "zhōu",
+    "chineseName": "舟部",
+    "englishName": "skiff radical",
+    "description": "Expresses things related to boats",
+    "strokeCount": 6
+  },
+  {
+    "number": 132,
+    "character": "衣",
+    "alternates": [
+      "衤"
+    ],
+    "pinyin": "yī",
+    "chineseName": "衣部",
+    "englishName": "clothes radical",
+    "description": "Expresses things related to clothing",
+    "strokeCount": 6
+  },
+  {
+    "number": 133,
+    "character": "羊",
+    "alternates": [
+      "⺶",
+      "⺷"
+    ],
+    "pinyin": "yáng",
+    "chineseName": "羊部",
+    "englishName": "sheep radical",
+    "description": "Expresses things related to sheep",
+    "strokeCount": 6
+  },
+  {
+    "number": 134,
+    "character": "米",
+    "alternates": [],
+    "pinyin": "mǐ",
+    "chineseName": "米部",
+    "englishName": "rice radical",
+    "description": "Expresses things related to grains, rations, and foodstuffs",
+    "strokeCount": 6
+  },
+  {
+    "number": 135,
+    "character": "聿",
+    "alternates": [
+      "肀",
+      "⺻"
+    ],
+    "pinyin": "yù",
+    "chineseName": "聿部",
+    "englishName": "brush radical",
+    "description": "Expresses things related to pens and written materials",
+    "strokeCount": 6
+  },
+  {
+    "number": 136,
+    "character": "艮",
+    "alternates": [],
+    "pinyin": "gèn",
+    "chineseName": "艮部",
+    "englishName": "boundary radical",
+    "description": "Doesn’t express a meaning, used more as a phonetic",
+    "strokeCount": 6
+  },
+  {
+    "number": 137,
+    "character": "羽",
+    "alternates": [],
+    "pinyin": "yǔ",
+    "chineseName": "羽部",
+    "englishName": "feather radical",
+    "description": "Expresses things related to birds, feathers, plumes, flying",
+    "strokeCount": 6
+  },
+  {
+    "number": 138,
+    "character": "糸",
+    "alternates": [
+      "糹",
+      "纟"
+    ],
+    "pinyin": "mì",
+    "chineseName": "糸部",
+    "englishName": "silk radical",
+    "description": "Expresses things related to silk, ropes, cotton, and hemp made textiles",
+    "strokeCount": 6
+  },
+  {
+    "number": 139,
+    "character": "麦",
+    "alternates": [
+      "麥"
+    ],
+    "pinyin": "mài",
+    "chineseName": "麦部",
+    "englishName": "wheat radical",
+    "description": "Expresses things related to wheat, barley, and grains",
+    "strokeCount": 7
+  },
+  {
+    "number": 140,
+    "character": "走",
+    "alternates": [],
+    "pinyin": "zǒu",
+    "chineseName": "走部",
+    "englishName": "travel radical",
+    "description": "Expresses things related to walking and traveling related actions of the feet",
+    "strokeCount": 7
+  },
+  {
+    "number": 141,
+    "character": "赤",
+    "alternates": [],
+    "pinyin": "chì",
+    "chineseName": "赤部",
+    "englishName": "crimson radical",
+    "description": "Expresses things related to the color red",
+    "strokeCount": 7
+  },
+  {
+    "number": 142,
+    "character": "豆",
+    "alternates": [],
+    "pinyin": "dòu",
+    "chineseName": "豆部",
+    "englishName": "bean radical",
+    "description": "Expresses things related to beans and plants",
+    "strokeCount": 7
+  },
+  {
+    "number": 143,
+    "character": "酉",
+    "alternates": [],
+    "pinyin": "yǒu",
+    "chineseName": "酉部",
+    "englishName": "liquor radical",
+    "description": "Expresses things related to liquor and fermented made foods and drinks",
+    "strokeCount": 7
+  },
+  {
+    "number": 144,
+    "character": "辰",
+    "alternates": [],
+    "pinyin": "chén",
+    "chineseName": "辰部",
+    "englishName": "morning radical",
+    "description": "Expresses things related to farm work",
+    "strokeCount": 7
+  },
+  {
+    "number": 145,
+    "character": "豕",
+    "alternates": [],
+    "pinyin": "shǐ",
+    "chineseName": "豕部",
+    "englishName": "boar radical",
+    "description": "Expresses things related to pigs",
+    "strokeCount": 7
+  },
+  {
+    "number": 146,
+    "character": "卤",
+    "alternates": [],
+    "pinyin": "lǔ",
+    "chineseName": "卤部",
+    "englishName": "brine radical",
+    "description": "Expresses things related to salt",
+    "strokeCount": 7
+  },
+  {
+    "number": 147,
+    "character": "里",
+    "alternates": [],
+    "pinyin": "lǐ",
+    "chineseName": "里部",
+    "englishName": "mile radical",
+    "description": "Expresses things related to places",
+    "strokeCount": 7
+  },
+  {
+    "number": 148,
+    "character": "足",
+    "alternates": [
+      "⻊"
+    ],
+    "pinyin": "zú",
+    "chineseName": "足部",
+    "englishName": "foot radical",
+    "description": "Expresses things related to the feet and foot actions.  Other forms include. “走”、“止”、“彳”、“辶”",
+    "strokeCount": 7
+  },
+  {
+    "number": 149,
+    "character": "身",
+    "alternates": [],
+    "pinyin": "shēn",
+    "chineseName": "身部",
+    "englishName": "body radical",
+    "description": "Expresses things related to the body",
+    "strokeCount": 7
+  },
+  {
+    "number": 150,
+    "character": "釆",
+    "alternates": [],
+    "pinyin": "biàn",
+    "chineseName": "釆部",
+    "englishName": "claw radical",
+    "description": "Expresses things related to discriminating and distinguishing",
+    "strokeCount": 7
+  },
+  {
+    "number": 151,
+    "character": "谷",
+    "alternates": [],
+    "pinyin": "gǔ",
+    "chineseName": "谷部",
+    "englishName": "valley radical",
+    "description": "Expresses things related to mountain valleys",
+    "strokeCount": 7
+  },
+  {
+    "number": 152,
+    "character": "豸",
+    "alternates": [],
+    "pinyin": "zhì",
+    "chineseName": "豸部",
+    "englishName": "beast radical",
+    "description": "Expresses things related to wild animals",
+    "strokeCount": 7
+  },
+  {
+    "number": 153,
+    "character": "角",
+    "alternates": [],
+    "pinyin": "jiǎo",
+    "chineseName": "角部",
+    "englishName": "horn radical",
+    "description": "Expresses things related to horns and drinking vessels",
+    "strokeCount": 7
+  },
+  {
+    "number": 154,
+    "character": "言",
+    "alternates": [
+      "讠"
+    ],
+    "pinyin": "yán",
+    "chineseName": "言部",
+    "englishName": "speech radical",
+    "description": "Expresses things related to speaking and language behavior",
+    "strokeCount": 7
+  },
+  {
+    "number": 155,
+    "character": "辛",
+    "alternates": [],
+    "pinyin": "xīn",
+    "chineseName": "辛部",
+    "englishName": "pungency radical",
+    "description": "Expresses things related to crime, punishment, penalty, spiciness",
+    "strokeCount": 7
+  },
+  {
+    "number": 156,
+    "character": "青",
+    "alternates": [],
+    "pinyin": "qīng",
+    "chineseName": "青部",
+    "englishName": "turquoise radical",
+    "description": "Expresses things related to the color blue",
+    "strokeCount": 8
+  },
+  {
+    "number": 157,
+    "character": "其",
+    "alternates": [],
+    "pinyin": "qí",
+    "chineseName": "其部",
+    "englishName": "Has no meaning as a radical",
+    "description": "As a character is the possessive pronoun “its”",
+    "strokeCount": 8
+  },
+  {
+    "number": 158,
+    "character": "雨",
+    "alternates": [],
+    "pinyin": "yǔ",
+    "chineseName": "雨部",
+    "englishName": "rain radical",
+    "description": "Expresses climate and meteorological relation to rain",
+    "strokeCount": 8
+  },
+  {
+    "number": 159,
+    "character": "齿",
+    "alternates": [],
+    "pinyin": "chǐ",
+    "chineseName": "齿部",
+    "englishName": "teeth radical",
+    "description": "Expresses things related to teeth and teeth shaped objects",
+    "strokeCount": 8
+  },
+  {
+    "number": 160,
+    "character": "黾",
+    "alternates": [
+      "黽"
+    ],
+    "pinyin": "mǐn",
+    "chineseName": "黾部",
+    "englishName": "toad radical",
+    "description": "Expresses things related to frogs, tortoises, and amphibian animals",
+    "strokeCount": 8
+  },
+  {
+    "number": 161,
+    "character": "隹",
+    "alternates": [],
+    "pinyin": "zhuī",
+    "chineseName": "隹部",
+    "englishName": "avian radical",
+    "description": "Expresses things related to flying creatures",
+    "strokeCount": 8
+  },
+  {
+    "number": 162,
+    "character": "金",
+    "alternates": [
+      "钅"
+    ],
+    "pinyin": "jīn",
+    "chineseName": "金部",
+    "englishName": "metal radical",
+    "description": "Expresses things related to metal, alloys, and metallic objects",
+    "strokeCount": 8
+  },
+  {
+    "number": 163,
+    "character": "鱼",
+    "alternates": [
+      "魚"
+    ],
+    "pinyin": "yú",
+    "chineseName": "鱼部",
+    "englishName": "fish radical",
+    "description": "Expresses things related to fish, aquatic and marine life",
+    "strokeCount": 8
+  },
+  {
+    "number": 164,
+    "character": "革",
+    "alternates": [],
+    "pinyin": "gé",
+    "chineseName": "革部",
+    "englishName": "leather radical",
+    "description": "Expresses things related to leather and leather-ware",
+    "strokeCount": 9
+  },
+  {
+    "number": 165,
+    "character": "骨",
+    "alternates": [],
+    "pinyin": "gǔ",
+    "chineseName": "骨部",
+    "englishName": "bone radical",
+    "description": "Expresses things related to bones and the human body",
+    "strokeCount": 9
+  },
+  {
+    "number": 166,
+    "character": "鬼",
+    "alternates": [],
+    "pinyin": "guǐ",
+    "chineseName": "鬼部",
+    "englishName": "ghost radical",
+    "description": "Expresses things related to ghosts, ghouls, specters and superstitions",
+    "strokeCount": 9
+  },
+  {
+    "number": 167,
+    "character": "食",
+    "alternates": [
+      "饣"
+    ],
+    "pinyin": "shí",
+    "chineseName": "食部",
+    "englishName": "food radical",
+    "description": "Expresses things related to eating and foods",
+    "strokeCount": 9
+  },
+  {
+    "number": 168,
+    "character": "音",
+    "alternates": [],
+    "pinyin": "yīn",
+    "chineseName": "音部",
+    "englishName": "sound radical",
+    "description": "Expresses thins related to phonics and sound",
+    "strokeCount": 9
+  },
+  {
+    "number": 169,
+    "character": "髟",
+    "alternates": [],
+    "pinyin": "biāo",
+    "chineseName": "髟部",
+    "englishName": "hair radical",
+    "description": "Expresses things related to hair",
+    "strokeCount": 10
+  },
+  {
+    "number": 170,
+    "character": "麻",
+    "alternates": [],
+    "pinyin": "má",
+    "chineseName": "麻部",
+    "englishName": "hemp radical",
+    "description": "Only used as a phonetic",
+    "strokeCount": 11
+  },
+  {
+    "number": 171,
+    "character": "鹿",
+    "alternates": [],
+    "pinyin": "lù",
+    "chineseName": "鹿部",
+    "englishName": "deer radical",
+    "description": "Expresses things related to animals in the deer family",
+    "strokeCount": 11
+  },
+  {
+    "number": 172,
+    "character": "黾",
+    "alternates": [],
+    "pinyin": "mǐn",
+    "chineseName": "黾部",
+    "englishName": "toad radical",
+    "description": "Expresses things related to lizards and amphibious creatures",
+    "strokeCount": 12
+  },
+  {
+    "number": 173,
+    "character": "黑",
+    "alternates": [],
+    "pinyin": "hēi",
+    "chineseName": "黑部",
+    "englishName": "black radical",
+    "description": "Expresses things related to blackness and dirtiness",
+    "strokeCount": 12
+  },
+  {
+    "number": 174,
+    "character": "鼠",
+    "alternates": [],
+    "pinyin": "shǔ",
+    "chineseName": "鼠部",
+    "englishName": "rodent radical",
+    "description": "Expresses things related to rodents",
+    "strokeCount": 13
+  },
+  {
+    "number": 175,
+    "character": "鼻",
+    "alternates": [],
+    "pinyin": "bí",
+    "chineseName": "鼻部",
+    "englishName": "nose radical",
+    "description": "Expresses things related to the nose and its actions",
+    "strokeCount": 14
+  }
+]
