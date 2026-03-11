@@ -57,7 +57,7 @@
     document.documentElement.classList.add('dark');
   }
 </script>
-<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
   * { -webkit-tap-highlight-color: transparent; }
@@ -448,7 +448,13 @@ function renderHome() {
           h('input', {
             type: 'range', min: '1', max: '175', value: String(state.rangeEnd),
             className: 'flex-1',
-            onInput: (e) => { state.rangeEnd = parseInt(e.target.value); render(); },
+            onInput: (e) => {
+              state.rangeEnd = parseInt(e.target.value);
+              const card = e.target.parentElement.parentElement;
+              card.querySelector('label').textContent = `Review radicals #${state.rangeStart} - #${state.rangeEnd}`;
+              e.target.nextElementSibling.textContent = state.rangeEnd;
+            },
+            onChange: () => render(),
           }),
           h('span', { className: 'text-sm text-gray-400 w-8' }, `${state.rangeEnd}`),
         ),
@@ -457,7 +463,13 @@ function renderHome() {
           h('input', {
             type: 'range', min: '1', max: String(state.rangeEnd), value: String(state.rangeStart),
             className: 'flex-1',
-            onInput: (e) => { state.rangeStart = parseInt(e.target.value); render(); },
+            onInput: (e) => {
+              state.rangeStart = parseInt(e.target.value);
+              const card = e.target.parentElement.parentElement;
+              card.querySelector('label').textContent = `Review radicals #${state.rangeStart} - #${state.rangeEnd}`;
+              e.target.previousElementSibling.textContent = state.rangeStart;
+            },
+            onChange: () => render(),
           }),
           h('span', { className: 'text-sm text-gray-400 w-8' }, `Start`),
         ),
